@@ -1,5 +1,8 @@
 # Hangman in C
- 
+
+ ## Demo
+[▶ Watch the demo video](https://drive.google.com/file/d/1Id1SakKPkDS4uj_9GuADuzki0OJsEMrU/view?usp=sharing)
+
 A terminal word-guessing game. You get a hint, guess one letter at a time, and have six wrong guesses before the figure is complete.
  
 ```
